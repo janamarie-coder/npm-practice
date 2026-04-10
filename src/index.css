@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600&display=swap');
+
+:root {
+  --primary-pink: #f4a7b9;
+  --light-pink: #fde8ef;
+  --soft-purple: #c9b8e8;
+  --soft-white: #fff9fb;
+  --text-dark: #5a3e4b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background-color: var(--soft-white);
+  color: var(--text-dark);
+  min-height: 100vh;
+}
